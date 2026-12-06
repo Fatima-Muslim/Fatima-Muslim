@@ -1,0 +1,8 @@
+{
+  "name": "Sahulat",
+  "description": "Ghar Ki Har Sahulat, Ab Ek Click Par — Secure full-stack home and health services marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
